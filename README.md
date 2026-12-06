@@ -61,19 +61,133 @@ https://raw.githubusercontent.com/liyou2024-ship-it/basic-payment-handler-skill/
 
 ## 安装到本地 skills 目录
 
+Zip 包内的顶层目录已经是 `basic-payment-handler/`，所以 `-d` 指向各工具的 skills 根目录即可，不要再额外创建同名子目录。
+
+### Claude Code 版
+
 ```bash
+mkdir -p ~/.claude/skills
+unzip basic-payment-handler.zip -d ~/.claude/skills/
+```
+
+安装路径：`~/.claude/skills/basic-payment-handler/`
+
+### WorkBuddy 版
+
+```bash
+mkdir -p ~/.workbuddy/skills
+unzip basic-payment-handler.zip -d ~/.workbuddy/skills/
+```
+
+海外版可改用：
+
+```bash
+mkdir -p ~/.workbuddy-ai/skills
+unzip basic-payment-handler.zip -d ~/.workbuddy-ai/skills/
+```
+
+安装路径：`~/.workbuddy/skills/basic-payment-handler/` 或 `~/.workbuddy-ai/skills/basic-payment-handler/`
+
+### Codex 版
+
+```bash
+mkdir -p ~/.agents/skills
+unzip basic-payment-handler.zip -d ~/.agents/skills/
+```
+
+安装路径：`~/.agents/skills/basic-payment-handler/`
+
+说明：部分 Codex 版本也兼容 `~/.codex/skills/`；若你的版本使用旧路径，把上面的 `~/.agents/skills` 换成 `~/.codex/skills` 即可。项目级可用 `.agents/skills/`。
+
+### OpenClaw 版
+
+```bash
+mkdir -p ~/.openclaw/skills
+unzip basic-payment-handler.zip -d ~/.openclaw/skills/
+```
+
+安装路径：`~/.openclaw/skills/basic-payment-handler/`
+
+项目工作区版本：
+
+```bash
+mkdir -p ~/.openclaw/workspace/skills
+unzip basic-payment-handler.zip -d ~/.openclaw/workspace/skills/
+```
+
+### OpenCode 版
+
+```bash
+mkdir -p ~/.config/opencode/skills
+unzip basic-payment-handler.zip -d ~/.config/opencode/skills/
+```
+
+安装路径：`~/.config/opencode/skills/basic-payment-handler/`
+
+项目级可用 `.opencode/skills/`；OpenCode 也兼容 `~/.claude/skills/` 与 `.claude/skills/`。
+
+### Hermes 版
+
+```bash
+mkdir -p ~/.hermes/skills
+unzip basic-payment-handler.zip -d ~/.hermes/skills/
+```
+
+安装路径：`~/.hermes/skills/basic-payment-handler/`
+
+Hermes 也支持分类目录，例如：
+
+```bash
+mkdir -p ~/.hermes/skills/payment
+unzip basic-payment-handler.zip -d ~/.hermes/skills/payment/
+```
+
+则路径为：`~/.hermes/skills/payment/basic-payment-handler/`
+
+### CodeBuddy 版
+
+```bash
+mkdir -p ~/.codebuddy/skills
 unzip basic-payment-handler.zip -d ~/.codebuddy/skills/
 ```
 
-安装后目录结构应为：
+安装路径：`~/.codebuddy/skills/basic-payment-handler/`
+
+## 安装后目录结构
+
+各工具只是 skills 根目录不同，安装后的 skill 目录结构一致：
 
 ```text
-~/.codebuddy/skills/basic-payment-handler/
+<工具 skills 根目录>/basic-payment-handler/
 ├── SKILL.md
+├── README.md
+├── LICENSE
+├── DISCLAIMER.md
+├── .gitignore
 ├── references/
+│   ├── payment-method-selection.md
+│   ├── official-direct.md
+│   ├── aggregators.md
+│   ├── information-checklist.md
+│   └── security-patterns.md
 ├── assets/
+│   └── env.example
 └── scripts/
+    └── check_payment_env.py
 ```
+
+路径对照：
+
+| 工具 | 用户级 skills 根目录 | 安装后路径 |
+| --- | --- | --- |
+| Claude Code | `~/.claude/skills/` | `~/.claude/skills/basic-payment-handler/` |
+| WorkBuddy 国内版 | `~/.workbuddy/skills/` | `~/.workbuddy/skills/basic-payment-handler/` |
+| WorkBuddy 海外版 | `~/.workbuddy-ai/skills/` | `~/.workbuddy-ai/skills/basic-payment-handler/` |
+| Codex | `~/.agents/skills/` | `~/.agents/skills/basic-payment-handler/` |
+| OpenClaw | `~/.openclaw/skills/` | `~/.openclaw/skills/basic-payment-handler/` |
+| OpenCode | `~/.config/opencode/skills/` | `~/.config/opencode/skills/basic-payment-handler/` |
+| Hermes | `~/.hermes/skills/` | `~/.hermes/skills/basic-payment-handler/` |
+| CodeBuddy | `~/.codebuddy/skills/` | `~/.codebuddy/skills/basic-payment-handler/` |
 
 ## 校验与打包
 

@@ -110,3 +110,9 @@ python3 scripts/check_payment_env.py miliu .env
 ## License
 
 本项目采用 [MIT License](./LICENSE)，可自由使用、复制、修改、合并、发布、分发、再许可和/或出售软件副本，但须保留版权声明和许可声明。
+
+## 免责声明
+
+本模板仅供 Node.js 支付接入学习与交流使用。请严格遵守相关法律法规，禁止用于非法业务（如黑灰产、诈骗等）。因使用不当造成的任何法律风险与资金损失，由使用者自行承担。
+
+完整声明见 [DISCLAIMER.md](./DISCLAIMER.md)。

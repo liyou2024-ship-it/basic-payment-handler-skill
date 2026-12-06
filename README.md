@@ -106,3 +106,7 @@ python3 scripts/check_payment_env.py miliu .env
 - 回调必须验签，并使用原始请求体或原始 query。
 - 订单状态单向流转，更新必须幂等。
 - 回调日志必须脱敏。
+
+## License
+
+本项目采用 [MIT License](./LICENSE)，可自由使用、复制、修改、合并、发布、分发、再许可和/或出售软件副本，但须保留版权声明和许可声明。
